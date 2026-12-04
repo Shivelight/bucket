@@ -1,6 +1,6 @@
 param(
     # overwrite upstream param
-    [String]$upstream = "Shivelight/scoop-bucket:main"
+    [String]$upstream = "Shivelight/bucket:main"
 )
 
 if (!$env:SCOOP_HOME) { $env:SCOOP_HOME = Convert-Path (scoop prefix scoop) }
